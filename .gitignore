@@ -1,3 +1,16 @@
-venv
-__pycache__
-data
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+ENV/
+
+# Databases & Data
+data/
+*.sqlite3
+*.db
+
+# OS files
+.DS_Store
+Thumbs.db
